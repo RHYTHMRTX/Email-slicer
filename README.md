@@ -1,0 +1,2 @@
+# Email-slicer
+Python project
